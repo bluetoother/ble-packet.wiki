@@ -1,9 +1,14 @@
-* A [Characteristic](https://www.bluetooth.com/specifications/gatt/characteristics) is a container of the user data. It is defined by
-    * **UUID**: a 16-bit number defined by SIG to represent a attribute
-    * **Value**: actual value of the user data which is a piece of bytes
+<br />
 
-* **Value** is a logical value and ble-packet can parse it into an object according to particular rules. The following table gives the fields and their data types of a parsed object.  
-* The 'flags' field tells how to parse the **Value**, and the rule is given with something like tempF(`bit0`) and tempC(`!bit0`).  
+## SIG-defined GATT Characteristics
+
+A [Characteristic](https://www.bluetooth.com/specifications/gatt/characteristics) is a container of the user data. It is defined by
+* **UUID**: a 16-bit number defined by SIG to represent a attribute
+* **Value**: actual value of the user data which is a piece of bytes
+
+**Value** is a logical value and ble-packet can parse it into an object according to particular rules. The following table gives the fields and their data types of a parsed object.  
+
+The 'flags' field tells how to parse the **Value**, and the rule is given with something like tempF(`bit0`) and tempC(`!bit0`).  
     - tempF(`bit0`) means that if bit0 of 'flags' is 1, the field `tempF` will be picked and parsed.  
     - tempC(`!bit0`) means that if bit0 of 'flags' is 0, the field `tempC` will be picked and parsed.  
     - medicationL(`bit4 & bit5`) means that if bit4 and bit5 of 'flags' are both 1, the field `medicationL` will be picked and parsed.  
