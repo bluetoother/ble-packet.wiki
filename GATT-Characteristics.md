@@ -9,23 +9,23 @@ A [Characteristic](https://www.bluetooth.com/specifications/gatt/characteristics
 **Value** is a logical value and ble-packet can parse it into an object according to particular rules. The following table gives the fields and their data types of a parsed object.  
 
 The 'flags' field tells how to parse the **Value**, and the rule is given with something like tempF(`bit0`) and tempC(`!bit0`).  
-    - tempF(`bit0`) means that if bit0 of 'flags' is 1, the field `tempF` will be picked and parsed.  
-    - tempC(`!bit0`) means that if bit0 of 'flags' is 0, the field `tempC` will be picked and parsed.  
-    - medicationL(`bit4 & bit5`) means that if bit4 and bit5 of 'flags' are both 1, the field `medicationL` will be picked and parsed.  
-    - Here is an example of the parsed result object of a Characteristic with UUID 0x2a1c
+* tempF(`bit0`) means that if bit0 of 'flags' is 1, the field `tempF` will be picked and parsed.  
+* tempC(`!bit0`) means that if bit0 of 'flags' is 0, the field `tempC` will be picked and parsed.  
+* medicationL(`bit4 & bit5`) means that if bit4 and bit5 of 'flags' are both 1, the field `medicationL` will be picked and parsed.  
+* Here is an example of the parsed result object of a Characteristic with UUID 0x2a1c
 
-        ```js
-        {   // Result object of UUID 0x2a1c 
-            flags: 2,       // bit0 = 0, bit1 = 1, bit2 = 0
-            tempC: 21.5,    // tempC(!bit0)
-            year: 2015,     // year(bit1)
-            month: 12,      // month(bit1)
-            day: 25,        // day(bit1)
-            hours: 21,      // hours(bit1)
-            minutes: 36,    // minutes(bit1) 
-            seconds: 12     // seconds(bit1) 
-        }
-        ```
+```javascript
+{   // Result object of UUID 0x2a1c 
+    flags: 2,       // bit0 = 0, bit1 = 1, bit2 = 0
+    tempC: 21.5,    // tempC(!bit0)
+    year: 2015,     // year(bit1)
+    month: 12,      // month(bit1)
+    day: 25,        // day(bit1)
+    hours: 21,      // hours(bit1)
+    minutes: 36,    // minutes(bit1) 
+    seconds: 12     // seconds(bit1) 
+}
+```
 
 <br />
 
@@ -43,6 +43,8 @@ The 'flags' field tells how to parse the **Value**, and the rule is given with s
     * `'ATT_ReadBlobRsp'`, `'ATT_PrepareWriteReq'`, `'ATT_PrepareWriteRsp'`,  `'GATT_WriteLongCharValue'`, `'GATT_ReliableWrites'`
 * ble-packet can not build and parse the Characteristic Value comes with the following UUIDs, since there are fields with variable length, optional, or unknown.  
     * `'0x2a2a'`, `'0x2a55'`, `'0x2a5a'`, `'0x2a63'`, `'0x2a64'`, `'0x2a66'`, `'0x2a6b'`, `'0x2aa4'`, `'0x2aa7'`, `'0x2aa9'`, `'0x2aaa'`, `'0x2aab'`, `'0x2aac'`
+
+<br />
 
 | UUID | Field Names | Filed types |
 |  -------------  |  -------------  |  -------------  | 
