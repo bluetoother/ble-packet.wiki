@@ -5,6 +5,7 @@
 **[5. APIs](#APIs)**  
 - [.frame()](#API_frame)  
 - [.parse()](#API_parse)  
+
 **6. Appendix**
 - [[BIPSO Characteristics]]  
 - [[GATT Characteristics]]  
