@@ -5,19 +5,19 @@ The **ble-packet** is the packet builder and parser used for process BLE attribu
 
 <br />
 <a name="GATT"></a>
-### 2. GATT Specifications  
+## 2. GATT Specifications  
 
 In BLE, an attributes is the smallest data entity defined by GATT (Generic Attributes). Attributes are used to describe the hierarchical data organization, such as **Services** and **Characteristics**, and pieces of the user data. A Service conceptually groups all the related Characteristics together, and each **Characteristic** always contain at least two attributes: *Characteristic Declaration* and *Characteristic Value*.
 
 <br />
 <a name="Installation"></a>
-### 3. Installation  
+## 3. Installation  
 
 > $ npm install ble-packet --save
 
 <br />
 <a name="Usage"></a>
-### 4. Usage  
+## 4. Usage  
 
 Require the module:
 ```js
