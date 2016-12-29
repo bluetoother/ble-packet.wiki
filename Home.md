@@ -1,7 +1,7 @@
 <a name="Overview"></a>
 ## 1. Overview  
 
-The **ble-packet** is the packet builder and parser used for process BLE attributes if they are [_GATT Specifications-defined_](https://www.bluetooth.com/specifications/GATT) ones or [_BIPSO Specifications-defined_](https://github.com/bluetoother/bipso/blob/master/doc/spec.md) ones.
+The **ble-packet** is the packet builder and parser used for process BLE attributes if they are [_GATT Specifications-defined_](https://www.bluetooth.com/specifications/GATT) ones or [_BIPSO Specifications-defined_](https://github.com/bluetoother/bipso/wiki/BIPSO-Specification) ones.
 
 <br />
 <a name="GATT"></a>
@@ -59,7 +59,7 @@ Generate the raw packet of a GATT-defined or BIPSO-defined attribute value.
 
 **Arguments:**
 
-1. `uuid` (_String_ | _Number_): UUID defined in [GATT Specifications](https://www.bluetooth.com/specifications/GATT) or [BIPSO Specification](https://github.com/bluetoother/bipso/blob/master/doc/spec.md).
+1. `uuid` (_String_ | _Number_): UUID defined in [GATT Specifications](https://www.bluetooth.com/specifications/GATT) or [BIPSO Specification](https://github.com/bluetoother/bipso/wiki/BIPSO-Specification).
 2. `value` (_Object_): A GATT-defined or BIPSO-defined attribute value.
 
 **Returns**
@@ -113,7 +113,7 @@ Parse a raw buffer into a GATT-defined or BIPSO-defined attribute value.
 
 **Arguments:**
 
-1. `uuid` (_String_ | _Number_): UUID defined in [GATT Specifications](https://www.bluetooth.com/specifications/GATT) or [BIPSO Specification](https://github.com/bluetoother/bipso/blob/master/doc/spec.md).
+1. `uuid` (_String_ | _Number_): UUID defined in [GATT Specifications](https://www.bluetooth.com/specifications/GATT) or [BIPSO Specification](https://github.com/bluetoother/bipso/wiki/BIPSO-Specification).
 2. `buf` (_Buffer_): Raw buffer to be parsed.
 3. `callback` (_Function_): `function(err, result) {...}`. Get called along with the parsed value.. 
 
